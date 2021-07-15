@@ -14,3 +14,5 @@ If you use this workflow in a paper, don't forget to give credits to the author 
 ### Step 2: Configure workflow
 
 Configure the workflow according to your needs via editing the files in the `config/` folder. Adjust the example `config.yaml` to configure the workflow execution, and `samples.tsv` to specify your sample setup. Information on how to setup the configuration file can be found in the config README  `config/README.md`, as recommended by snakemake best practices. 
+
+If you are using the workflow and would like to give feedback or troubleshoot, consider joining the discord server [here](https://discord.gg/RaXjP8APCq)
