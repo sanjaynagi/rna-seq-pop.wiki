@@ -16,10 +16,12 @@ Configure the workflow according to your needs via editing the files in the `con
 
 ### Step 3: Run workflow
 
-Navigate to the root folder of the repository and run the workflow. 
+Navigate to the root folder of the repository and run the workflow. For example:
 
 ```
 snakemake --use-conda --cores 16
 ```
+
+Here, conda will be used to install the required environments and run the workflow on 16 cores.
 
 If you are using the workflow and would like to give feedback or troubleshoot, consider joining the discord server [here](https://discord.gg/RaXjP8APCq)
