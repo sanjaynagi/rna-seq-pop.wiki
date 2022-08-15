@@ -13,7 +13,7 @@ If you use this workflow in a paper, don't forget to give credits to the author 
 
 To use the workflow, the user must supply a metadata sheet (usually 'config/samples.tsv'), and either have the fq.gz read files in "resources/reads/", or supply a separate fastq.tsv file which matches sampleIDs to the path of paired-end reads. 
 
-Configure the workflow according to your needs via editing the files in the `config/` folder. Adjust the example `config.yaml` to configure the workflow execution, and `samples.tsv` to specify your sample setup. Information on how to setup the configuration file can be found in the example config and the config README  `config/README.md`, as recommended by snakemake best practices. 
+Configure the workflow according to your needs via editing the files in the `config/` folder. Adjust the example `config.yaml` to configure the workflow execution, and `samples.tsv` to specify your sample setup. Information on how to setup the configuration file can be found in the example config file.
 
 ### Requirements 
  
