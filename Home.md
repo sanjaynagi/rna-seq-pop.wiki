@@ -11,7 +11,7 @@ If you use this workflow in a paper, don't forget to give credits to the author 
 
 ### Step 2: Configure workflow
 
-To use the workflow, the user must supply a metadata sheet (usually 'config/samples.tsv'), and either have the fq.gz read files in "resources/reads/", or supply a separate fastq.tsv file which matches sampleIDs to the path of paired-end reads. 
+To use the workflow, the user must supply a metadata sheet (usually 'config/samples.tsv'), and either have the fastq.gz read files in "resources/reads/", or add an fq1 and fq2 column to the sample metadata sheet, indicating the path to the reads from the root directory.
 
 Configure the workflow according to your needs via editing the files in the `config/` folder. Adjust the example `config.yaml` to configure the workflow execution, and `samples.tsv` to specify your sample setup. Information on how to setup the configuration file can be found in the example config file.
 
